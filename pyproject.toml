@@ -1,0 +1,16 @@
+[project]
+name = "bank-statement-extractor"
+version = "0.1.0"
+description = "A small utility to extract structured data from Indonesian Bank e-statements"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=2.3.3",
+    "openpyxl>=3.1.5",
+    "pypdf[crypto]>=6.6.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.13",
+]
